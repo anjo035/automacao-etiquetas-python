@@ -1,0 +1,101 @@
+sku,produto,categoria,preco_fornecedor,margem_percentual
+SKU001,RTX 3060 Modelo 2,GPU,2353.9,10
+SKU002,Placa-mãe B550 Modelo 1,Placa-mãe,1170.83,30
+SKU003,Placa-mãe B450 Modelo 5,Placa-mãe,1506.23,30
+SKU004,RTX 3060 Modelo 1,GPU,1523.63,30
+SKU005,Core i7 Modelo 3,Processador,1576.01,25
+SKU006,HD 1TB Modelo 4,Armazenamento,1194.01,10
+SKU007,Teclado Mecânico Modelo 2,Periféricos,1624.54,10
+SKU008,SSD 1TB Modelo 3,Armazenamento,672.4,30
+SKU009,Placa-mãe X570 Modelo 2,Placa-mãe,898.81,15
+SKU010,Monitor 27'' 165Hz Modelo 3,Monitor,1028.48,20
+SKU011,RTX 4060 Modelo 5,GPU,2459.05,20
+SKU012,RX 6600 Modelo 3,GPU,2407.35,20
+SKU013,HD 2TB Modelo 5,Armazenamento,2245.32,20
+SKU014,Headset Gamer Modelo 5,Periféricos,916.73,20
+SKU015,Placa-mãe B550 Modelo 2,Placa-mãe,2482.02,30
+SKU016,RX 7600 Modelo 3,GPU,2367.99,20
+SKU017,Fonte 500W Modelo 2,Fonte,563.0,25
+SKU018,Fonte 500W Modelo 5,Fonte,233.94,30
+SKU019,Mouse Gamer Modelo 1,Periféricos,134.07,20
+SKU020,Core i5 Modelo 2,Processador,1670.62,10
+SKU021,RAM 32GB DDR4 Modelo 4,Memória,999.28,25
+SKU022,Fonte 500W Modelo 4,Fonte,2087.41,15
+SKU023,Fonte 650W Modelo 2,Fonte,484.83,30
+SKU024,Monitor 27'' 165Hz Modelo 5,Monitor,1724.29,30
+SKU025,Monitor 27'' 165Hz Modelo 4,Monitor,310.92,10
+SKU026,Core i5 Modelo 2,Processador,2136.43,25
+SKU027,RAM 16GB DDR4 Modelo 4,Memória,1267.84,10
+SKU028,Monitor 24'' 144Hz Modelo 5,Monitor,457.65,20
+SKU029,SSD 480GB Modelo 1,Armazenamento,362.87,15
+SKU030,Fonte 650W Modelo 3,Fonte,2163.11,25
+SKU031,RAM 16GB DDR4 Modelo 5,Memória,130.12,25
+SKU032,RX 6600 Modelo 2,GPU,2263.33,30
+SKU033,Fonte 750W Modelo 4,Fonte,1419.75,15
+SKU034,Headset Gamer Modelo 3,Periféricos,1089.48,25
+SKU035,HD 1TB Modelo 5,Armazenamento,2197.25,25
+SKU036,Ryzen 5 Modelo 1,Processador,1850.01,10
+SKU037,Ryzen 7 Modelo 2,Processador,2170.47,30
+SKU038,RX 7600 Modelo 1,GPU,1272.58,25
+SKU039,RTX 3060 Modelo 5,GPU,665.02,20
+SKU040,RAM 16GB DDR4 Modelo 5,Memória,2261.66,25
+SKU041,Fonte 650W Modelo 4,Fonte,449.98,10
+SKU042,Placa-mãe B450 Modelo 4,Placa-mãe,709.7,15
+SKU043,RAM 16GB DDR4 Modelo 1,Memória,1243.44,30
+SKU044,RTX 3060 Modelo 5,GPU,778.09,25
+SKU045,Ryzen 5 Modelo 2,Processador,852.51,15
+SKU046,Core i5 Modelo 2,Processador,1069.35,10
+SKU047,Ryzen 5 Modelo 2,Processador,1651.04,10
+SKU048,Monitor 27'' 165Hz Modelo 2,Monitor,1025.74,10
+SKU049,RAM 8GB DDR4 Modelo 2,Memória,1204.51,25
+SKU050,Fonte 500W Modelo 5,Fonte,1830.18,30
+SKU051,Monitor 24'' 144Hz Modelo 4,Monitor,324.14,20
+SKU052,RTX 3060 Modelo 4,GPU,2217.65,20
+SKU053,RX 7600 Modelo 1,GPU,1490.54,25
+SKU054,Placa-mãe B450 Modelo 1,Placa-mãe,266.82,10
+SKU055,Monitor 27'' 165Hz Modelo 1,Monitor,1998.68,10
+SKU056,RX 7600 Modelo 1,GPU,1677.82,20
+SKU057,Core i5 Modelo 3,Processador,2402.14,10
+SKU058,Headset Gamer Modelo 1,Periféricos,1326.83,15
+SKU059,Placa-mãe B450 Modelo 4,Placa-mãe,2221.18,20
+SKU060,Mouse Gamer Modelo 3,Periféricos,1319.41,25
+SKU061,Monitor 27'' 165Hz Modelo 2,Monitor,169.8,20
+SKU062,Teclado Mecânico Modelo 2,Periféricos,394.24,10
+SKU063,RX 6600 Modelo 5,GPU,2471.55,30
+SKU064,Mouse Gamer Modelo 5,Periféricos,2037.92,20
+SKU065,Placa-mãe B550 Modelo 4,Placa-mãe,801.46,20
+SKU066,RTX 3060 Modelo 3,GPU,2258.48,20
+SKU067,SSD 240GB Modelo 2,Armazenamento,540.59,20
+SKU068,Placa-mãe B450 Modelo 4,Placa-mãe,815.98,25
+SKU069,RX 6600 Modelo 1,GPU,1356.4,15
+SKU070,Placa-mãe X570 Modelo 2,Placa-mãe,592.33,25
+SKU071,Core i7 Modelo 3,Processador,2293.64,10
+SKU072,RAM 8GB DDR4 Modelo 5,Memória,2311.14,25
+SKU073,Fonte 500W Modelo 1,Fonte,874.46,20
+SKU074,Fonte 500W Modelo 4,Fonte,2187.01,25
+SKU075,RAM 32GB DDR4 Modelo 4,Memória,1328.18,20
+SKU076,Monitor 27'' 165Hz Modelo 3,Monitor,1111.99,15
+SKU077,RAM 8GB DDR4 Modelo 2,Memória,1170.6,30
+SKU078,Fonte 650W Modelo 2,Fonte,2420.28,10
+SKU079,Mouse Gamer Modelo 1,Periféricos,1280.64,30
+SKU080,Core i5 Modelo 1,Processador,2046.9,10
+SKU081,Monitor 24'' 144Hz Modelo 1,Monitor,919.02,15
+SKU082,Core i7 Modelo 5,Processador,1547.06,25
+SKU083,SSD 1TB Modelo 5,Armazenamento,369.96,15
+SKU084,Monitor 24'' 144Hz Modelo 5,Monitor,604.43,30
+SKU085,Core i7 Modelo 3,Processador,2115.38,30
+SKU086,RAM 8GB DDR4 Modelo 5,Memória,587.22,10
+SKU087,RX 6600 Modelo 4,GPU,1566.73,15
+SKU088,Headset Gamer Modelo 2,Periféricos,1343.51,25
+SKU089,RX 6600 Modelo 3,GPU,293.33,25
+SKU090,Headset Gamer Modelo 4,Periféricos,740.57,25
+SKU091,Fonte 500W Modelo 2,Fonte,812.57,10
+SKU092,RTX 4060 Modelo 2,GPU,1895.93,15
+SKU093,RAM 16GB DDR4 Modelo 3,Memória,967.19,10
+SKU094,Placa-mãe B550 Modelo 3,Placa-mãe,943.56,15
+SKU095,RAM 8GB DDR4 Modelo 4,Memória,1295.45,15
+SKU096,SSD 240GB Modelo 5,Armazenamento,1357.42,20
+SKU097,RAM 16GB DDR4 Modelo 2,Memória,1743.38,10
+SKU098,Fonte 500W Modelo 2,Fonte,2454.5,25
+SKU099,RX 7600 Modelo 1,GPU,2148.54,30
+SKU100,RTX 4060 Modelo 1,GPU,1348.24,10
